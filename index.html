@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vahit Kaan - Portfolio</title>
+    <title>Vahit Kaan Aygün — Portfolio</title>
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +15,7 @@
 <body>
     <nav class="sidebar">
         <div class="logo">
-            <img src="portrait.png" alt="Vahit Kaan" class="logo-img">
+            <img src="portrait.png" alt="Vahit Kaan Aygün" class="logo-img">
         </div>
         <div class="hamburger" id="hamburger">
             <span></span>
@@ -39,8 +39,8 @@
             <div class="hero-overlay"></div>
             <div class="hero-content">
                 <p class="greeting">Hello, I'm</p>
-                <h1>Vahit Kaan</h1>
-                <p class="subtitle">Cybersecurity Specialist</p>
+                <h1>Vahit Kaan Aygün</h1>
+                <p class="subtitle">IT Student · Cybersecurity &amp; Networks · Embedded Systems</p>
                 <div class="cta-container">
                     <a href="#projects" class="btn primary">View My Work</a>
                     <a href="#contact" class="btn secondary">Contact Me</a>
@@ -52,24 +52,20 @@
         <section id="about" class="page-section reveal">
             <h2>About Me</h2>
             <p class="section-text">
-                I am a third-year IT student at Vistula University, passionate about building a career in <span
-                    class="highlight">cybersecurity</span> and <span class="highlight">game development</span>. My goal
-                is to gain hands-on experience through internship opportunities while continuing to strengthen both my
-                technical knowledge and practical skills.
+                I'm Vahit Kaan Aygün, a final-year IT student at Vistula University in Warsaw, specialising in
+                <span class="highlight">Cybersecurity and Computer Networks Engineering</span>. I'm looking for an
+                internship in cybersecurity, networking or IT infrastructure.
             </p>
             <p class="section-text">
-                So far, I have developed a prototype of a platformer game using Unreal Engine, created a small
-                restaurant management program in C#, and built a personal portfolio website with HTML and CSS. In
-                addition, I have gained solid experience working with different Linux distributions, including Fedora
-                and Arch Linux, and I hold Cisco certifications that complement my technical background. I also had the
-                chance to participate in a hackathon, which gave me valuable insight into teamwork and real-world
-                problem-solving.
+                I learn by building. I run my own <span class="highlight">home lab</span> on Ubuntu Server with Docker
+                and Tailscale, wrote a penetration-testing assistant that analyses nmap scans with a fully local LLM,
+                and build <span class="highlight">ESP32 hardware</span> — from a USB audio device to a talking AI
+                assistant on a touchscreen. Linux has been my daily OS for about two years — SteamOS on my main PC, CachyOS on my laptop and Ubuntu Server on my home server, after Ubuntu and Fedora before that —, and I hold Cisco and Python certificates.
             </p>
             <p class="section-text">
-                Known for being <span class="highlight">problem-solving oriented</span> and a <span
-                    class="highlight">fast learner</span>, I adapt quickly to new technologies and enjoy challenges that
-                push me to grow. My ambition is to contribute to innovative projects in cybersecurity and game
-                development while continuously expanding my expertise in the IT field.
+                I've taken part in HackYeah in Kraków twice (building a game with my team the second time) and
+                regularly join Warsaw tech events such as Claude Code meetups, GDG on Campus and Google for Startups
+                workshops. I'm a fast learner who enjoys hard problems and turning ideas into working things.
             </p>
         </section>
 
@@ -77,69 +73,53 @@
         <section id="projects" class="page-section reveal">
             <h2>Projects</h2>
             <div class="project-grid">
-                <!-- Project 1 -->
-                <div class="project-card">
-                    <img src="network-thumb.png" alt="Network Security" class="project-img">
+                <a href="https://github.com/vahitkaan213/esp-ui-assistant" target="_blank" rel="noopener" class="project-card">
+                    <img src="thumbs/esp-ui.svg" alt="ESP UI — AI Voice Assistant" class="project-img">
                     <div class="project-info">
-                        <div class="project-title">Network Guard</div>
-                        <p class="project-desc">Real-time traffic analysis and intrusion detection system.</p>
+                        <div class="project-title">ESP UI — AI Voice Assistant</div>
+                        <p class="project-desc">Talking desk assistant on an ESP32-S3 touchscreen: animated face at 21–30 fps, Whisper → Claude → GPU TTS pipeline.</p>
                     </div>
-                </div>
-                <!-- Project 2 -->
-                <div class="project-card">
-                    <img src="chat-thumb.png" alt="Secure Chat" class="project-img">
+                </a>
+                <a href="https://github.com/vahitkaan213/llm-pentest-assistant" target="_blank" rel="noopener" class="project-card">
+                    <img src="thumbs/pentest.svg" alt="LLM Pentest Assistant" class="project-img">
                     <div class="project-info">
-                        <div class="project-title">CipherChat</div>
-                        <p class="project-desc">End-to-end encrypted messaging with self-destructing messages.</p>
+                        <div class="project-title">LLM Pentest Assistant</div>
+                        <p class="project-desc">nmap scans summarised and analysed by a fully local LLM (Ollama) — no scan data leaves the machine.</p>
                     </div>
-                </div>
-                <!-- Project 3 -->
-                <div class="project-card">
-                    <img src="terminal-thumb.png" alt="Pentest Tool" class="project-img">
+                </a>
+                <a href="https://github.com/vahitkaan213/home-lab" target="_blank" rel="noopener" class="project-card">
+                    <img src="thumbs/homelab.svg" alt="Home Lab" class="project-img">
                     <div class="project-info">
-                        <div class="project-title">AutoPentest</div>
-                        <p class="project-desc">Automated script for vulnerability scanning in web apps.</p>
+                        <div class="project-title">Home Lab</div>
+                        <p class="project-desc">Ubuntu Server with 12 Docker services, Portainer and Tailscale; backups before every change and rollback-safe upgrades.</p>
                     </div>
-                </div>
-                <!-- Project 4 -->
-                <div class="project-card">
-                    <img src="analysis-thumb.png" alt="Data Analysis" class="project-img">
+                </a>
+                <a href="https://github.com/vahitkaan213/universal-rgb-control" target="_blank" rel="noopener" class="project-card">
+                    <img src="thumbs/rgb.svg" alt="Universal RGB Control" class="project-img">
                     <div class="project-info">
-                        <div class="project-title">ThreatViz</div>
-                        <p class="project-desc">Visualizing cyber threats using machine learning models.</p>
+                        <div class="project-title">Universal RGB Control</div>
+                        <p class="project-desc">All RGB around my PC under OpenRGB, plus my own modes: screen-reactive lighting, CS2 game state, order progress.</p>
                     </div>
-                </div>
-                <!-- Project 5 -->
-                <div class="project-card">
-                    <img src="portfolio-thumb.png" alt="Portfolio" class="project-img">
+                </a>
+                <a href="https://github.com/vahitkaan213/esp32-usb-audio" target="_blank" rel="noopener" class="project-card">
+                    <img src="thumbs/usb-audio.svg" alt="ESP32-S3 USB Audio Device" class="project-img">
                     <div class="project-info">
-                        <div class="project-title">Vahit's Portfolio</div>
-                        <p class="project-desc">High-performance personal website with momentum scrolling.</p>
+                        <div class="project-title">ESP32-S3 USB Audio Device</div>
+                        <p class="project-desc">Plug-and-play USB Audio Class microphone and speaker (48 kHz/16-bit) with TinyUSB and an I²S mic.</p>
                     </div>
-                </div>
-                <!-- Project 6 -->
-                <div class="project-card">
-                    <img src="wifi-thumb.png" alt="WiFi Security" class="project-img">
+                </a>
+                <a href="https://github.com/vahitkaan213/esp-now-remote" target="_blank" rel="noopener" class="project-card">
+                    <img src="thumbs/espnow.svg" alt="ESP-NOW Wireless Control Unit" class="project-img">
                     <div class="project-info">
-                        <div class="project-title">WiFi Auditor</div>
-                        <p class="project-desc">Automated wireless network security scanner and vulnerability assessor.
-                        </p>
+                        <div class="project-title">ESP-NOW Wireless Control Unit</div>
+                        <p class="project-desc">ESP32-C3 remote driving an ESP32-S3 display over ESP-NOW with under 2 ms latency and a real-time 3D visualiser.</p>
                     </div>
-                </div>
-                <!-- Project 7 -->
-                <div class="project-card">
-                    <img src="malware-thumb.png" alt="Malware Sandbox" class="project-img">
-                    <div class="project-info">
-                        <div class="project-title">Malware Sandbox</div>
-                        <p class="project-desc">Isolated environment for safe execution and behavioral analysis of
-                            suspicious files.</p>
-                    </div>
-                </div>
+                </a>
                 <!-- GitHub Card -->
-                <a href="https://github.com/vahitkaan213" target="_blank" class="project-card github-card">
+                <a href="https://github.com/vahitkaan213" target="_blank" rel="noopener" class="project-card github-card">
                     <div class="github-content">
                         <div class="project-title">Check my GitHub</div>
-                        <p class="project-desc">See all my open source contributions and code repositories.</p>
+                        <p class="project-desc">Source code for all of these projects and more.</p>
                         <span class="arrow">→</span>
                     </div>
                 </a>
@@ -156,7 +136,7 @@
                         Whether you have a question or just want to say hi, I'll try my best to get back to you!
                     </p>
 
-                    <form class="contact-form" action="mailto:vahit@example.com" method="post" enctype="text/plain">
+                    <form class="contact-form" action="mailto:vahitkaan2@gmail.com" method="post" enctype="text/plain">
                         <div class="form-group">
                             <input type="text" name="name" placeholder="Your Name" required>
                         </div>
@@ -213,7 +193,7 @@
     </main>
 
     <!-- Lenis for Smooth Scrolling -->
-    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js" integrity="sha384-li4UtcFCH6QeUqR4JyV58/VgTprMuz9aauj+oWtew7V4Y7ZVjnvz5px9Y3UCG0Ea" crossorigin="anonymous"></script>
     <script>
 
         // Initialize Lenis
